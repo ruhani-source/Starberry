@@ -25,16 +25,13 @@
 //#define REMOTEXY__DEBUGLOG    
 
 // RemoteXY select connection mode and include library 
-#define REMOTEXY_MODE__SOFTSERIAL
+#define REMOTEXY_MODE__ESP32CORE_BLE
 
-#include <SoftwareSerial.h>
+#include <BLEDevice.h>
 
 // RemoteXY connection settings 
-#define REMOTEXY_SERIAL_RX 2
-#define REMOTEXY_SERIAL_TX 3
-#define REMOTEXY_SERIAL_SPEED 9600
+#define REMOTEXY_BLUETOOTH_NAME "RemoteXY"
 #define REMOTEXY_ACCESS_PASSWORD "Starberry"
-
 
 #include <RemoteXY.h>
 
